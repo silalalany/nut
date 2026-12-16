@@ -1,0 +1,16 @@
+@import "tailwindcss";
+@import "@heroui/styles";
+
+@theme inline {
+  --font-sans: var(--font-noto-thai), system-ui, sans-serif;
+  --font-display: var(--font-mali), var(--font-noto-thai), sans-serif;
+}
+
+@keyframes twinkle {
+  0%, 100% { opacity: 0.2; }
+  50% { opacity: 1; }
+}
+
+.twinkle {
+  animation: twinkle 3s ease-in-out infinite;
+}
